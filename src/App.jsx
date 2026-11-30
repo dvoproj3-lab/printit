@@ -21,7 +21,7 @@ function Login() {
   return (
     <div className="Login-container">
       <h1>Welcome to Printit</h1>
-      <p>Your one-stop solution for all printing needs.</p>
+      <p>One-stop shop for all your printing needs.</p>
 
       <div className="login-section">
         <h2>Login</h2>
