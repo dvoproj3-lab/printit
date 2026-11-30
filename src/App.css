@@ -1,0 +1,368 @@
+
+
+/* Apply basic styling to the entire page */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e2e8f0;
+}
+
+/* Main login container */
+.Login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main heading */
+.Login-container h1 {
+  color: #1e293b;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.Login-container p {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Login card */
+.login-section {
+  width: 100%;
+  max-width: 450px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Login heading */
+.login-section h2 {
+  text-align: center;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Form layout */
+.login-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+.login-section label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #334155;
+}
+
+/* Input fields */
+.login-section input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* Input focus effect */
+.login-section input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Login button */
+.login-section button {
+  width: 100%;
+  padding: 12px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Button hover effect */
+.login-section button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Registration link */
+.login-section a {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #2563eb;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.login-section a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .Login-container h1 {
+    font-size: 28px;
+  }
+
+  .login-section {
+    padding: 25px;
+  }
+}
+
+
+/* Registration page container */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Registration heading */
+.register-container h1 {
+  color: #1e293b;
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Registration form */
+.register-container form {
+  width: 100%;
+  max-width: 420px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+.register-container label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #334155;
+}
+
+/* Input fields */
+.register-container input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* Input focus */
+.register-container input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Register button */
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Button hover */
+.register-container button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Login link */
+.register-container a {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #2563eb;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.register-container a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .register-container h1 {
+    font-size: 26px;
+  }
+
+  .register-container form {
+    padding: 25px;
+  }
+}
+
+
+/* Dashboard main container */
+.dashboard-container {
+  min-height: 100vh;
+  padding: 35px;
+  background-color: #f4f6f9;
+}
+
+/* Welcome heading */
+.dashboard-container h1 {
+  color: #1e293b;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.dashboard-container > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Summary cards container */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* Individual cards */
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Card headings */
+.card h3 {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Card numbers */
+.card p {
+  color: #2563eb;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Recent requests section */
+.dashboard-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table headings and cells */
+.dashboard-container th,
+.dashboard-container td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Table heading */
+.dashboard-container th {
+  background-color: #f1f5f9;
+  color: #334155;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container {
+    padding: 20px;
+    overflow-x: auto;
+  }
+}
+
+
+
+/* Main dashboard layout */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background-color: #1e293b;
+  padding: 25px 15px;
+  flex-shrink: 0;
+}
+
+/* PrintIt branding */
+.sidebar h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Sidebar navigation */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sidebar buttons */
+.sidebar button {
+  width: 100%;
+  padding: 13px;
+  background: transparent;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.sidebar button:hover {
+  background-color: #334155;
+}
+
+/* Dashboard content */
+.dashboard-layout .dashboard-container {
+  flex: 1;
+  min-width: 0;
+}
+
+

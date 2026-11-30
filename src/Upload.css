@@ -1,0 +1,95 @@
+
+.upload-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e9eef5;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.upload-card {
+  width: 500px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.upload-card h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.upload-description {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.file-upload-area {
+  padding: 30px;
+  border: 2px dashed #94a3b8;
+  border-radius: 10px;
+  background-color: #f8fafc;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.file-label:hover {
+  background-color: #1d4ed8;
+}
+
+#fileinput {
+  display: none;
+}
+
+.file-info {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.selected-file {
+  margin-top: 20px;
+  color: #15803d;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.upload-error {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.upload-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-button:hover:not(:disabled) {
+  background-color: #15803d;
+}
+
+.upload-button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
