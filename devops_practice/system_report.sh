@@ -15,3 +15,5 @@ echo "Directory: $CURRENT_DIR"
 echo "Disk Usage"
 echo "$DISK_USAGE"
 echo "======================================="
+
+echo "Testing git reset"
